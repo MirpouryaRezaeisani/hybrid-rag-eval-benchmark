@@ -1,0 +1,29 @@
+[
+  {
+    "pipeline": "Dense-Only (FAISS)",
+    "hit_at_1": 65.5,
+    "hit_at_5": 85.5,
+    "mrr_at_5": 72.81,
+    "avg_retrieval_ms": 21.33,
+    "answer_f1": 36.32,
+    "faithfulness_pct": 5.2
+  },
+  {
+    "pipeline": "Hybrid (BM25 + Dense RRF)",
+    "hit_at_1": 71.5,
+    "hit_at_5": 90.5,
+    "mrr_at_5": 79.46,
+    "avg_retrieval_ms": 47.53,
+    "answer_f1": 35.92,
+    "faithfulness_pct": 5.33
+  },
+  {
+    "pipeline": "Hybrid + Reranker",
+    "hit_at_1": 57.5,
+    "hit_at_5": 80.5,
+    "mrr_at_5": 65.77,
+    "avg_retrieval_ms": 452.9,
+    "answer_f1": 32.53,
+    "faithfulness_pct": 7.43
+  }
+]

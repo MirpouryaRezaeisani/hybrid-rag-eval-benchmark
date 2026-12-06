@@ -1,0 +1,91 @@
+{
+  "best_pipeline": "Hybrid (BM25 + Dense RRF)",
+  "total_gen_queries": 60,
+  "retrieval_misses_top3": 10,
+  "generation_failures_despite_good_context": 30,
+  "sample_retrieval_misses": [
+    {
+      "question": "What do some people protest against?",
+      "gold_answers": [
+        "legitimacy of a particular law",
+        "law",
+        "laws",
+        "the legitimacy of any government"
+      ],
+      "gold_retrieved_top3": false,
+      "generated_answer": "Some people protest against unfair laws and unjust actions by government entities like trade unions, banks, and foreign governments.",
+      "answer_f1": 10.0,
+      "context_snippet": "Some theories of civil disobedience hold that civil disobedience is only justified against governmental entities. Brownlee argues that disobedience in opposition to the decisions of non-governmental agencies such as trade unions, banks, and private universities can be justified if it reflects \"a larger challenge to the legal system that permits those decisions to be taken\". The same principle, she argues, applies to breaches of law in protest against international organizations and foreign governments. Howard Zinn writes, \"There may be many times when protesters choose to go to jail, as a way of continuing their protest, as a way of reminding their countrymen of injustice. But that is different than the notion that they must go to jail as part of a rule connected with civil disobedience. The key point is that the spirit of protest should be maintained all the way, whether it is done by remaining in jail, or by evading it. To accept jail penitently as an accession to 'the rules' is to switch suddenly to a spirit of subservience, to demean the seriousness of the protest...In particular, the neo-conservative insistence on a guilty plea should be eliminated.\" One of its earliest massive implementations was brought about by Egyptians against the British occupation in the 1919 Revolution. Civil disobedience is one of the many ways people have rebelled against what they deem to be unfair laws. It has been used in many nonviolent resistance movements in India (Gandhi's campaigns for ",
+      "faithfulness_score": 5.93
+    },
+    {
+      "question": "What composer used Luther's hymns in his works?",
+      "gold_answers": [
+        "Johann Sebastian Bach",
+        "Johann Sebastian Bach",
+        "Bach"
+      ],
+      "gold_retrieved_top3": false,
+      "generated_answer": "J.S. Bach used Luther's hymns in his works.",
+      "answer_f1": 22.22,
+      "context_snippet": "Luther was a prolific hymn-writer, authoring hymns such as \"Ein feste Burg ist unser Gott\" (\"A Mighty Fortress Is Our God\"), based on Psalm 46, and \"Vom Himmel hoch, da komm ich her\" (\"From Heaven Above to Earth I Come\"), based on Luke 2:11\u201312. Luther connected high art and folk music, also all classes, clergy and laity, men, women and children. His tool of choice for this connection was the singing of German hymns in connection with worship, school, home, and the public arena. He often accompanied the sung hymns with a lute, later recreated as the waldzither that became a national instrument of Germany in the 20th century. Luther wrote \"Aus tiefer Not schrei ich zu dir\" (\"From depths of woe I cry to you\") in 1523 as a hymnic version of Psalm 130 and sent it as a sample to encourage evangelical colleagues to write psalm-hymns for use in German worship. In a collaboration with Paul Speratus, this and seven other hymns were published in the Achtliederbuch, the first Lutheran hymnal. In 1524 Luther developed his original four-stanza psalm paraphrase into a five-stanza Reformation hymn that developed the theme of \"grace alone\" more fully. Because it expressed essential Reformation doctrine, this expanded version of \"Aus tiefer Not\" was designated as a regular component of several regional Lutheran liturgies and was widely used at funerals, including Luther's own. Along with Erhart Hegenwalt's hymnic version of Psalm 51, Luther's expanded hymn was also adopted for use with the fif",
+      "faithfulness_score": 0.06
+    },
+    {
+      "question": "What was Disney-ABC International Television previously known as?",
+      "gold_answers": [
+        "Buena Vista International Television",
+        "Buena Vista International Television",
+        "Buena Vista International Television"
+      ],
+      "gold_retrieved_top3": false,
+      "generated_answer": "Disney-ABC Television Group launched ABC1 in the UK in 2004 but later discontinued it due to poor viewer ratings.",
+      "answer_f1": 9.09,
+      "context_snippet": "The American Broadcasting Company (ABC) (stylized in its logo as abc since 1957) is an American commercial broadcast television network that is owned by the Disney\u2013ABC Television Group, a subsidiary of Disney Media Networks division of The Walt Disney Company. The network is part of the Big Three television networks. The network is headquartered on Columbus Avenue and West 66th Street in Manhattan, with additional major offices and production facilities in New York City, Los Angeles and Burbank, California. A second period of international expansion is linked to that of the ESPN network in the 1990s, and policies enacted in the 2000s by Disney Media Networks (which included the expansion of several of the company's U.S.-based cable networks including Disney Channel and its spinoffs Toon Disney, Playhouse Disney and Jetix; although Disney also sold its 33% stake in European sports channel Eurosport for $155 million in June 2000). In contrast to Disney's other channels, ABC is broadcast in the United States, although the network's programming is syndicated in many countries. The policy regarding wholly owned international networks was revived in 2004 when on September 27 of that year, ABC announced the launch of ABC1, a free-to-air channel in the United Kingdom owned by the ABC Group. However, on September 8, 2007, Disney announced that it would discontinue ABC1 citing to the channel's inability to attain sustainable viewership. With ABC1's shutdown that October, the company's ",
+      "faithfulness_score": 0.23
+    }
+  ],
+  "sample_generation_failures": [
+    {
+      "question": "Where would the Launch Operations Center be located, as more land was needed for a bigger rocket?",
+      "gold_answers": [
+        "Merritt Island",
+        "Florida",
+        "Merritt Island",
+        "Merritt Island",
+        "Merritt Island"
+      ],
+      "gold_retrieved_top3": true,
+      "generated_answer": "The Launch Operations Center would be located immediately north of Canaveral at Merritt Island.",
+      "answer_f1": 26.67,
+      "context_snippet": "It also became clear that Apollo would outgrow the Canaveral launch facilities in Florida. The two newest launch complexes were already being built for the Saturn I and IB rockets at the northernmost end: LC-34 and LC-37. But an even bigger facility would be needed for the mammoth rocket required for the manned lunar mission, so land acquisition was started in July 1961 for a Launch Operations Center (LOC) immediately north of Canaveral at Merritt Island. The design, development and construction of the center was conducted by Kurt H. Debus, a member of Dr. Wernher von Braun's original V-2 rocket engineering team. Debus was named the LOC's first Director. Construction began in November 1962. Upon Kennedy's death, President Johnson issued an executive order on November 29, 1963, to rename the LOC and Cape Canaveral in honor of Kennedy. The LOC included Launch Complex 39, a Launch Control Center, and a 130 million cubic foot (3.7 million cubic meter) Vertical Assembly Building (VAB) in which the space vehicle (launch vehicle and spacecraft) would be assembled on a Mobile Launcher Platform and then moved by a transporter to one of several launch pads. Although at least three pads were planned, only two, designated A and B, were completed in October 1965. The LOC also included an Operations and Checkout Building (OCB) to which Gemini and Apollo spacecraft were initially received prior to being mated to their launch vehicles. The Apollo spacecraft could be tested in two vacuum cham",
+      "faithfulness_score": 0.05
+    },
+    {
+      "question": "How is Newport's airport connected to the city?",
+      "gold_answers": [
+        "Metro Light Rail system",
+        "Metro Light Rail",
+        "via the Metro Light Rail system"
+      ],
+      "gold_retrieved_top3": true,
+      "generated_answer": "Newcastle International Airport is connected to the city via the Metro Light Rail system, taking approximately 20 minutes to travel into Newcastle city centre.",
+      "answer_f1": 37.04,
+      "context_snippet": "Newcastle International Airport is located approximately 6 miles (9.7 km) from the city centre on the northern outskirts of the city near Ponteland and is the larger of the two main airports serving the North East. It is connected to the city via the Metro Light Rail system and a journey into Newcastle city centre takes approximately 20 minutes. The airport handles over five million passengers per year, and is the tenth largest, and the fastest growing regional airport in the UK, expecting to reach 10 million passengers by 2016, and 15 million by 2030. As of 2007[update], over 90 destinations are available worldwide. Southern California is home to Los Angeles International Airport, the second-busiest airport in the United States by passenger volume (see World's busiest airports by passenger traffic) and the third by international passenger volume (see Busiest airports in the United States by international passenger traffic); San Diego International Airport the busiest single runway airport in the world; Van Nuys Airport, the world's busiest general aviation airport; major commercial airports at Orange County, Bakersfield, Ontario, Burbank and Long Beach; and numerous smaller commercial and general aviation airports. Formed in 1946, Sierra Sky Park Airport is a residential airport community born of a unique agreement in transportation law to allow personal aircraft and automobiles to share certain roads. Sierra Sky Park was the first aviation community to be built[citation nee",
+      "faithfulness_score": 0.16
+    },
+    {
+      "question": "What feature will enrich the the pedestrian friendly environment after restoration?",
+      "gold_answers": [
+        "wide sidewalks",
+        "wide sidewalks",
+        "wide sidewalks"
+      ],
+      "gold_retrieved_top3": true,
+      "generated_answer": "The public art pieces will feature wide sidewalks (up to 28' on the east side of the street) to continue with the pedestrian friendly environment of the district.",
+      "answer_f1": 16.0,
+      "context_snippet": "Fulton Street in Downtown Fresno was Fresno's main financial and commercial district before being converted into one of the nation's first pedestrian malls in 1964. Renamed the Fulton Mall, the area contains the densest collection of historic buildings in Fresno. While the Fulton Mall corridor has suffered a sharp decline from its heyday, the Mall includes some of the finest public art pieces in the country, including the only Pierre-Auguste Renoir piece in the world that one can walk up to and touch. Current plans call for the reopening of the Fulton Mall to automobile traffic. The public art pieces will be restored and placed near their current locations and will feature wide sidewalks (up to 28' on the east side of the street) to continue with the pedestrian friendly environment of the district. Harvard has purchased tracts of land in Allston, a walk across the Charles River from Cambridge, with the intent of major expansion southward. The university now owns approximately fifty percent more land in Allston than in Cambridge. Proposals to connect the Cambridge campus with the new Allston campus include new and enlarged bridges, a shuttle service and/or a tram. Plans also call for sinking part of Storrow Drive (at Harvard's expense) for replacement with park land and pedestrian access to the Charles River, as well as the construction of bike paths, and buildings throughout the Allston campus. The institution asserts that such expansion will benefit not only the school, but ",
+      "faithfulness_score": 0.05
+    }
+  ]
+}

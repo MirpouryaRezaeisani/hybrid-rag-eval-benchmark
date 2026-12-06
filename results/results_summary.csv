@@ -1,0 +1,4 @@
+pipeline,hit_at_1,hit_at_5,mrr_at_5,avg_retrieval_ms,answer_f1,faithfulness_pct
+Dense-Only (FAISS),65.5,85.5,72.81,21.33,36.32,5.2
+Hybrid (BM25 + Dense RRF),71.5,90.5,79.46,47.53,35.92,5.33
+Hybrid + Reranker,57.5,80.5,65.77,452.9,32.53,7.43
